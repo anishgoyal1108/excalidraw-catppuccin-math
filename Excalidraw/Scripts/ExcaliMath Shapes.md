@@ -2,7 +2,7 @@
 ExcaliMath — Shape browser.
 
 Opens a persistent sidepanel tab that browses the STEM shape packs in
-97. Attachments/Excalidraw/Libraries — geometry, algebra, statistics,
+Excalidraw/Libraries — geometry, algebra, statistics,
 physics/circuits, biology and chemistry. Search across every pack, then click
 a shape to drop it at the centre of the view.
 
@@ -14,7 +14,7 @@ Shape packs from https://github.com/tamerUAE/excalimath (scripts/output).
 ```js*/
 
 const SCRIPT_NAME = "ExcaliMath Shapes";
-const LIBRARY_DIR = "97. Attachments/Excalidraw/Libraries";
+const LIBRARY_DIR = "Excalidraw/Libraries";
 const THUMB_PADDING = 5;
 
 const app = ea.plugin.app;

@@ -1,17 +1,13 @@
 # Excalidraw Catppuccin Math
 
-I wanted the maths on my drawings to follow the page colours, instead of keeping black equations on a dark canvas. These Obsidian Excalidraw scripts add equations, graphs, shapes and handwriting conversion, plus a Catppuccin recolour toggle. The startup hook retints equations and graphs when a drawing opens in the other theme.
+Equations, function graphs and STEM shapes inside Obsidian Excalidraw. Canvas Tools opens the math tools and optional Live Check and Good Question in the sidepane. Handwriting tools convert ink to LaTeX. Colour syncing keeps the maths readable when you change the canvas theme.
 
-The maths tools are adapted from [ExcaliMath](https://github.com/tamerUAE/excalimath), under its MIT licence. `LICENSE-excalimath` preserves that licence; `LICENSE` covers the additions. This is an Obsidian script kit, not a build of the original web application.
+![Equation editor with a rendered LaTeX preview on a Catppuccin canvas](docs/images/equations.png)
 
-You need Obsidian and its Excalidraw plugin. Copy the `Excalidraw` directory into your vault, keeping the script paths. Copy `templates` to your Excalidraw template folder and the stylesheet in `snippets` to `.obsidian/snippets`, then enable it. Set Excalidraw's startup script to `Excalidraw/ExcalidrawStartup.md`. The scripts appear in Excalidraw's script controls; Pin All Scripts can put them on the toolbar.
+![Sine and cosine plotted and inserted from the graph panel](docs/images/graph.png)
 
-Graph needs Plotly 3.5.0. Download the full browser bundle from `https://cdn.plot.ly/plotly-3.5.0.min.js` and save it as `Excalidraw/Scripts/lib/plotly.js`. The large bundle is deliberately left out of this repository; retain its MIT notice when installing it.
+![STEM shape library in Obsidian](docs/images/shapes.png)
 
-Copy the two `.example.json` files in `Scripts/lib` to the same names without `.example`. They contain loopback defaults and no saved credentials. Math Pen settings let you choose local Pix2Text, SimpleTex, or a bridge model; AI Settings controls the bridge address and model list. The sample model choices are replaceable examples.
+[Setup and optional OCR](docs/setup.md). Requires Obsidian, Excalidraw and Excalidraw Extras; graphs also need Plotly.
 
-For local handwriting OCR, run `ocr/server.py` in an environment with Pillow, Transformers, Optimum's ONNX Runtime support and the model dependencies. It loads `breezedeus/pix2text-mfr-1.5` once and listens on `127.0.0.1:8503`. `PIX2TEXT_MODEL`, `PIX2TEXT_HOST` and `PIX2TEXT_PORT` override those defaults. The first start downloads model weights. SimpleTex needs your own access credential, entered locally through Math Pen settings. Bridge-based assistance needs a separately configured claude-bridge.
-
-`recolor.py` exposes `Catppuccin(Path("palette.json")).recolor(scene)` for export pipelines working with decoded Excalidraw JSON. It returns the recoloured scene and a count; it preserves image elements. The bundled templates contain no text or embedded files and are stored as plain JSON so they can be inspected.
-
-Screenshots still needed: the same sample drawing before and after the recolour toggle, and a handwriting selection converted into LaTeX. No screenshots of personal drawings are included.
+Adapted from [ExcaliMath](https://github.com/tamerUAE/excalimath). [Original MIT licence](LICENSE-excalimath) · [Additions](LICENSE). Screenshots use a separate demo vault.

@@ -231,11 +231,21 @@ async function updatePreview() {
     preview.textContent = "";
     return;
   }
-  if (!obsidian?.renderMath) {
-    preview.textContent = tex;
-    return;
-  }
   try {
+    // Automate scripts do not always have Obsidian's plugin-scoped require().
+    // Use the same renderer as canvas insertion when that module is unavailable.
+    if (!obsidian?.renderMath) {
+      const colour = document.body.classList.contains("theme-dark") ? "#cdd6f4" : "#1e1e1e";
+      const rendered = await ea.tex2dataURL(`\\color{${colour}}{${tex}}`, 2);
+      if (token !== previewToken) return;
+      if (!rendered?.dataURL) throw new Error("Enable Excalidraw Extras and its MathJax to SVG feature.");
+      const image = document.createElement("img");
+      image.src = rendered.dataURL;
+      image.alt = tex;
+      image.style.maxWidth = "100%";
+      preview.appendChild(image);
+      return;
+    }
     if (obsidian.loadMathJax) await obsidian.loadMathJax();
     if (token !== previewToken) return; // a newer keystroke won
     const rendered = obsidian.renderMath(tex, true);
