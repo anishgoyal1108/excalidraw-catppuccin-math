@@ -1,0 +1,41 @@
+/* Better Export PDF / print fix.
+   adaptive_images.css applies mix-blend-mode: multiply to images inside any
+   .theme-light container. The export container is `.print.theme-light`, so
+   embedded images (e.g. Excalidraw) get multiplied against the dark page and
+   go nearly black in the HTML preview. Chromium's PDF backend ignores blend
+   modes anyway, so forcing `normal` makes the preview and the PDF agree. */
+.print img {
+  mix-blend-mode: normal;
+  filter: none;
+}
+
+/* Excalidraw embeds: fit to the note width in reading mode and in exports.
+   Overrides the 550px / 80% caps from images.css and adaptive_images.css and
+   the plugin's default embed width. */
+.markdown-preview-view img.excalidraw-embedded-img,
+.markdown-preview-view img.excalidraw-embedded-img:hover,
+.print img.excalidraw-embedded-img,
+.markdown-preview-view .excalidraw-svg img,
+.print .excalidraw-svg img {
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  height: auto !important;
+}
+.markdown-preview-view .excalidraw-svg,
+.print .excalidraw-svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Excalidraw embeds already match the page colour (transparent background,
+   canvas set to the theme base), so do not screen/multiply-blend them. The
+   screen blend from adaptive_images.css lightens a base-coloured box against
+   the base-coloured page. */
+.markdown-preview-view img.excalidraw-embedded-img,
+.markdown-preview-view .excalidraw-svg img,
+.print img.excalidraw-embedded-img {
+  mix-blend-mode: normal !important;
+  filter: none !important;
+}

@@ -1,0 +1,9 @@
+{
+  "engine": "pix2text",
+  "simpletexToken": "",
+  "pix2textUrl": "http://127.0.0.1:8503/predict",
+  "pix2textField": "file",
+  "pix2textPath": "latex",
+  "simpletexCalls": 0,
+  "simpletexMonthCalls": 0
+}

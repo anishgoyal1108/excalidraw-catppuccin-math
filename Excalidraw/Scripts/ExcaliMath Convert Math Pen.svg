@@ -1,0 +1,12 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- handwritten stroke, in the math-ink colour -->
+    <path d="M8 26 C14 14, 22 34, 28 22 C32 14, 36 28, 40 20" stroke="#1971c2" stroke-width="4.5"/>
+    <!-- conversion arrow -->
+    <path d="M14 44 L52 44 M44 37 L52 44 L44 51" stroke="black" stroke-width="4"/>
+    <!-- rendered result: an aligned equation -->
+    <path d="M12 64 L26 64 M12 72 L26 72" stroke="black" stroke-width="3.5"/>
+    <path d="M36 60 L50 60 M43 60 L43 76 M36 76 L50 76" stroke="black" stroke-width="3.5"/>
+    <path d="M58 64 L70 64 M58 72 L70 72" stroke="black" stroke-width="3.5"/>
+  </g>
+</svg>

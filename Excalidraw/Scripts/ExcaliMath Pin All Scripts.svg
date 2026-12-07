@@ -1,0 +1,9 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <g fill="none" stroke="black" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- pushpin -->
+    <path d="M46 8 L68 30 L58 34 L52 52 L26 26 L44 20 Z"/>
+    <path d="M26 26 L10 66"/>
+    <!-- the row of buttons it pins to -->
+    <path d="M12 74 L20 74 M32 74 L40 74 M52 74 L60 74" stroke-width="4"/>
+  </g>
+</svg>

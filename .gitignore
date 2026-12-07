@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+Excalidraw/Scripts/lib/mathpen-settings.json
+Excalidraw/Scripts/lib/excalimath-ai.json
+Excalidraw/Scripts/lib/plotly.js

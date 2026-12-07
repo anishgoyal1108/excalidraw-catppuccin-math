@@ -1,0 +1,10 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <g fill="none" stroke="#1971c2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- nib -->
+    <path d="M54 8 L70 24 L30 64 L12 68 L16 50 Z"/>
+    <path d="M12 68 L22 58"/>
+    <!-- written maths trailing from the nib -->
+    <path d="M14 30 L26 30 M20 24 L20 36" stroke-width="3.5"/>
+    <path d="M44 44 L60 44 M44 52 L60 52" stroke-width="3.5"/>
+  </g>
+</svg>
